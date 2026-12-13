@@ -24,7 +24,7 @@ PRODUCTS = {
 
 # --- Header ---
 st.title("🛒 N2N Grocery Store")
-st.markdown("Apni zaroorat ki cheezein select karein aur asani se order place karein!")
+st.markdown("Fresh groceries, daily essentials, and dry fruits — delivered straight to your doorstep.")
 st.divider()
 
 # --- Layout: Left side par Products, Right side par Shopping Cart ---
